@@ -1,11 +1,6 @@
 <h1 align="center">Olá, eu sou o Márcio Ramos 👨‍💻</h1>
 <h3 align="center">Estudante de Engenharia de Software na UCSal</h3>
 
-<p align="center">
-  <a href="mailto:seuemail@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN_AQUI/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-</p>
-
 <img align="right" width="240" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif"/>
 
 <div align="left">
