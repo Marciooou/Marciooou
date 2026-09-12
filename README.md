@@ -20,6 +20,6 @@
 
   <h3>🚀 Tecnologias e Ferramentas</h3>
   
-  <img src="https://skillicons.dev/icons?i=python,java,html,css,js,ts,angular,mysql" alt="Minhas Habilidades" />
+  <img src="https://skillicons.dev/icons?i=python,java,spring,html,css,js,ts,angular,mysql" alt="Minhas Habilidades" />
 
   <br><br><br>
